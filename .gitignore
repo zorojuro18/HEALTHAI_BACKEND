@@ -1,0 +1,69 @@
+# ------------------------------
+# PYTHON / FLASK / BACKEND
+# ------------------------------
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.log
+
+# Environment variables
+.env
+.env.*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# ------------------------------
+# SQLITE + CHROMA + RAG
+# ------------------------------
+
+# Default SQLite
+*.sqlite
+*.sqlite3
+
+# Our RAG vector DB (DO NOT UPLOAD)
+rag/chroma_db/
+rag/chroma.sqlite3
+rag/embedding/
+rag/RAG_datasets/
+
+# Any chroma inside the root
+chroma_db/
+chroma.sqlite3
+
+# ------------------------------
+# TRANSFORMERS / LLM CACHE
+# ------------------------------
+HF_HOME/
+transformers_cache/
+cache/
+.huggingface/
+huggingface/
+
+# Large model files accidentally generated
+*.bin
+*.pt
+*.pth
+*.h5
+*.model
+*.onnx
+
+# ------------------------------
+# MONGO LOCKS / TEMP
+# ------------------------------
+*.lock
+
+# ------------------------------
+# FOLDERS WE NEVER UPLOAD
+# ------------------------------
+rag/chroma_db/
+rag/embedding/
+rag/RAG_datasets/
+rag/chroma.sqlite3
+
+# ------------------------------
+# VSCODE
+# ------------------------------
+.vscode/

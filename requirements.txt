@@ -1,0 +1,10 @@
+flask
+flask-jwt-extended
+pymongo
+bson
+bcrypt
+sentence-transformers
+chromadb
+transformers
+torch
+python-dotenv
