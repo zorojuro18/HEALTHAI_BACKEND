@@ -27,7 +27,10 @@ Thumbs.db
 rag/chroma_db/
 rag/chroma.sqlite3
 rag/embedding/
-rag/RAG_datasets/
+#rag/RAG_datasets/
+# Ignore everything in RAG_datasets EXCEPT final_corpus.csv
+rag/RAG_datasets/*
+!rag/RAG_datasets/final_corpus.csv
 
 # Any chroma inside the root
 chroma_db/
@@ -60,7 +63,7 @@ huggingface/
 # ------------------------------
 rag/chroma_db/
 rag/embedding/
-rag/RAG_datasets/
+#rag/RAG_datasets/
 rag/chroma.sqlite3
 
 # ------------------------------
